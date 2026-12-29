@@ -1,0 +1,63 @@
+{
+  "name": "@pirulug/lite-youtube",
+  "description": "A web component that loads YouTube embed iframes faster. ShadowDom based version of Paul Irish' concept.",
+  "author": "pirulug",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:pirulug/lite-youtube.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:watch": "tsc --watch",
+    "start": "npm run build && web-dev-server --open demo/ --node-resolve",
+    "start:watch": "concurrently --raw \"tsc --watch --preserveWatchOutput\" \"wds --watch --open /demo --node-resolve\"",
+    "demo": "npm run build && web-dev-server --watch --open demo/ --node-resolve",
+    "lint": "npm run lint:eslint && npm run lint:prettier",
+    "lint:eslint": "eslint \"src/**/*.ts\" \"test/**/*.ts\"",
+    "lint:prettier": "prettier --check \"src/**/*.ts\" \"test/**/*.ts\"",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
+    "test": "tsc -p tsconfig.test.json && wtr --coverage",
+    "test:watch": "tsc -p tsconfig.test.json && wtr --coverage --watch",
+    "make-test-badges": "istanbul-badges-readme",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "license": "MIT",
+  "version": "1.9.0",
+  "type": "module",
+  "main": "./dist/lite-youtube.js",
+  "module": "./dist/lite-youtube.js",
+  "types": "./dist/lite-youtube.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/lite-youtube.d.ts",
+      "import": "./dist/lite-youtube.js"
+    }
+  },
+  "keywords": [
+    "web components",
+    "youtube"
+  ],
+  "devDependencies": {
+    "@open-wc/eslint-config": "^13.1.0",
+    "@open-wc/testing": "^5.0.0",
+    "@types/mocha": "^10.0.10",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "@web/dev-server": "^1.0.2",
+    "@web/test-runner": "^1.0.1",
+    "@web/test-runner-commands": "^1.1.1",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "istanbul-badges-readme": "^1.9.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "arrowParens": "avoid"
+  }
+}
