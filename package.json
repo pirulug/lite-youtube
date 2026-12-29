@@ -4,7 +4,14 @@
   "author": "pirulug",
   "repository": {
     "type": "git",
-    "url": "git@github.com:pirulug/lite-youtube.git"
+    "url": "git+https://github.com/pirulug/lite-youtube.git"
+  },
+  "homepage": "https://github.com/pirulug/lite-youtube#readme",
+  "bugs": {
+    "url": "https://github.com/pirulug/lite-youtube/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "tsc",
