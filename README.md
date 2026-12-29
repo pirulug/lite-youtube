@@ -49,7 +49,7 @@ import { LiteYTEmbed, type PosterQuality } from '@pirulug/lite-youtube';
 ### CDN
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/npm/@pirulug/lite-youtube@1/dist/lite-youtube.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@pirulug/lite-youtube@0.0.1/dist/lite-youtube.js"></script>
 ```
 
 ## Basic Usage
